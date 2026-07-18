@@ -4,3 +4,4 @@
 |--------|--------|
 | Laptop | Available |
 | Monitor | Available |
+| Printer | Assigned |
